@@ -1,6 +1,6 @@
 {
   "root": "/home/runner/work/loxen/loxen/.upstream",
-  "generated": "2026-12-25T20:16:12+00:00",
+  "generated": "2026-12-26T19:08:51+00:00",
   "files": [
     {
       "path": "Moblin Live Activity/MoblinLiveActivityApp.swift",
@@ -1526,6 +1526,28 @@
       "wave": 0
     },
     {
+      "path": "Moblin/RemoteControl/RemoteControlPatch.swift",
+      "lines": 143,
+      "sha256": "3345742913e859e645eb994cf248c76d33ddb77f37db4f6878121a052eec7063",
+      "imports": [
+        "Foundation"
+      ],
+      "tier": "logic",
+      "declared_types": [
+        "RemoteControlJsonValue"
+      ],
+      "private_types": [],
+      "declared_functions": [
+        "remoteControlMergePatch",
+        "remoteControlPatched"
+      ],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.remotecontrol",
+      "kotlin_path": "app/src/main/java/com/moblin/android/remotecontrol/RemoteControlPatch.kt",
+      "deps": [],
+      "wave": 0
+    },
+    {
       "path": "Moblin/StreamingPlatforms/Twitch/TwitchCommon.swift",
       "lines": 24,
       "sha256": "e2a0e4dcbdde476a9ddac16289851103e28a3f0f7099c5f40a69cc6acc3cd795",
@@ -1806,26 +1828,6 @@
       "declared_globals": [],
       "kotlin_package": "com.moblin.android.various.network",
       "kotlin_path": "app/src/main/java/com/moblin/android/various/network/NetworkInterfaceTypeSelector.kt",
-      "deps": [],
-      "wave": 0
-    },
-    {
-      "path": "Moblin/Various/Network/Ports.swift",
-      "lines": 18,
-      "sha256": "6ff97eab74bd8ad08aee874be4cc0d2ea533a2645e31888203d67cc6247cc80b",
-      "imports": [
-        "Foundation"
-      ],
-      "tier": "logic",
-      "declared_types": [
-        "DefaultTcpPorts",
-        "DefaultUdpPorts"
-      ],
-      "private_types": [],
-      "declared_functions": [],
-      "declared_globals": [],
-      "kotlin_package": "com.moblin.android.various.network",
-      "kotlin_path": "app/src/main/java/com/moblin/android/various/network/Ports.kt",
       "deps": [],
       "wave": 0
     },
@@ -2924,27 +2926,6 @@
       "wave": 1
     },
     {
-      "path": "Moblin/Various/Settings/SettingsHttpProxy.swift",
-      "lines": 30,
-      "sha256": "b0510f930a1567f1f4eed988a6174a3bc1f64c240e90c923c139a3df223158b6",
-      "imports": [
-        "Foundation"
-      ],
-      "tier": "logic",
-      "declared_types": [
-        "SettingsHttpProxy"
-      ],
-      "private_types": [],
-      "declared_functions": [],
-      "declared_globals": [],
-      "kotlin_package": "com.moblin.android.various.settings",
-      "kotlin_path": "app/src/main/java/com/moblin/android/various/settings/SettingsHttpProxy.kt",
-      "deps": [
-        "Moblin/Various/Network/Ports.swift"
-      ],
-      "wave": 1
-    },
-    {
       "path": "Moblin/Various/Storages/FileStorage.swift",
       "lines": 67,
       "sha256": "96bf7bf74d99c9577f3ce48be6873d28b38cd97a4a87a4dc6b4a2a680d6d26d1",
@@ -3853,8 +3834,8 @@
     },
     {
       "path": "Common/Various/Validate.swift",
-      "lines": 238,
-      "sha256": "f125e5a2cacb18ea6b1d2c92d2c1140fa1c2315e2ae80f1df72702ae8f2f1c53",
+      "lines": 248,
+      "sha256": "0610057082e95831a6a970c0583a96572328e3a4f2414c2c44bb1ea34e9ba312",
       "imports": [
         "Foundation"
       ],
@@ -3866,6 +3847,7 @@
         "isValidNonEmpty",
         "isValidIngestLatency",
         "isValidRistVirtualPort",
+        "isValidSrtlaPort",
         "isValidPort",
         "isValidRtmpUrl",
         "isValidUrl",
@@ -5087,6 +5069,29 @@
       "wave": 5
     },
     {
+      "path": "Moblin/Various/Network/Ports.swift",
+      "lines": 57,
+      "sha256": "2fae9a7addd405c3f9eb975468592cab67b9696115d47765b76f86377a674d6d",
+      "imports": [
+        "Foundation"
+      ],
+      "tier": "logic",
+      "declared_types": [
+        "DefaultTcpPorts",
+        "DefaultUdpPorts",
+        "UdpPortOwner"
+      ],
+      "private_types": [],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.various.network",
+      "kotlin_path": "app/src/main/java/com/moblin/android/various/network/Ports.kt",
+      "deps": [
+        "Moblin/Various/Settings/Settings.swift"
+      ],
+      "wave": 5
+    },
+    {
       "path": "Moblin/Various/ReplayFrameExtractor.swift",
       "lines": 224,
       "sha256": "2d636b9688c2e49f74d3af498c38b17130247c241d780388c0310ea0ade8884e",
@@ -5137,6 +5142,27 @@
       "kotlin_path": "app/src/main/java/com/moblin/android/various/settings/SettingsDebug.kt",
       "deps": [
         "Moblin/Various/Settings/Settings.swift"
+      ],
+      "wave": 5
+    },
+    {
+      "path": "Moblin/Various/Settings/SettingsHttpProxy.swift",
+      "lines": 30,
+      "sha256": "b0510f930a1567f1f4eed988a6174a3bc1f64c240e90c923c139a3df223158b6",
+      "imports": [
+        "Foundation"
+      ],
+      "tier": "logic",
+      "declared_types": [
+        "SettingsHttpProxy"
+      ],
+      "private_types": [],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.various.settings",
+      "kotlin_path": "app/src/main/java/com/moblin/android/various/settings/SettingsHttpProxy.kt",
+      "deps": [
+        "Moblin/Various/Network/Ports.swift"
       ],
       "wave": 5
     },
@@ -6266,8 +6292,8 @@
     },
     {
       "path": "MoblinTests/Common/Various/ValidateSuite.swift",
-      "lines": 25,
-      "sha256": "1f4aa0228c3013f044d957de77b1dadb896fa4cacabc9097785dfb14db415e02",
+      "lines": 35,
+      "sha256": "dad84fe1ca782ec99243ba01c98c8651d90216a53d406d9d088c430714b6bd8c",
       "imports": [
         "Foundation",
         "Testing"
@@ -8495,8 +8521,8 @@
     },
     {
       "path": "Moblin/Various/Settings/SettingsIngests.swift",
-      "lines": 685,
-      "sha256": "a04f2424cbad982588f0faf061a50456a8b13edc924e3a0683c3ff3c77532e73",
+      "lines": 690,
+      "sha256": "b1a2276e46ce3e38fea217a45851d64d5047ffb624077af9b4ac2b1af1580210",
       "imports": [
         "Foundation"
       ],
@@ -8752,6 +8778,30 @@
       "wave": 11
     },
     {
+      "path": "MoblinTests/Moblin/Various/Network/PortsSuite.swift",
+      "lines": 59,
+      "sha256": "9daa8b0a9859a476b6dccb642d53091e5a0bbe54c7dcef61f87a195c3719e2e5",
+      "imports": [
+        "Foundation",
+        "Testing"
+      ],
+      "tier": "test",
+      "declared_types": [
+        "PortsSuite"
+      ],
+      "private_types": [],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.various.network",
+      "kotlin_path": "app/src/test/java/com/moblin/android/various/network/PortsSuite.kt",
+      "deps": [
+        "Moblin/Various/Network/Ports.swift",
+        "Moblin/Various/Settings/Settings.swift",
+        "Moblin/Various/Settings/SettingsIngests.swift"
+      ],
+      "wave": 11
+    },
+    {
       "path": "MoblinTests/Moblin/Various/Settings/SettingsGameControllerSuite.swift",
       "lines": 38,
       "sha256": "a2b5886e9f81bcabb368fe7837896404f606478ebfde6898eeda134ac393c749",
@@ -8771,6 +8821,29 @@
       "deps": [
         "Moblin/Various/Settings/SettingsGameController.swift",
         "Moblin/Various/Settings/SettingsGimbal.swift"
+      ],
+      "wave": 11
+    },
+    {
+      "path": "MoblinTests/Moblin/Various/Settings/SettingsSrtlaServerSuite.swift",
+      "lines": 27,
+      "sha256": "f14c85476bdd112b2af2d98150ea99d6bfaf6c1d75e4d92c4ee31ce9a32bfb8f",
+      "imports": [
+        "Foundation",
+        "Testing"
+      ],
+      "tier": "test",
+      "declared_types": [
+        "SettingsSrtlaServerSuite"
+      ],
+      "private_types": [],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.various.settings",
+      "kotlin_path": "app/src/test/java/com/moblin/android/various/settings/SettingsSrtlaServerSuite.kt",
+      "deps": [
+        "Moblin/Various/Model/ModelCamera.swift",
+        "Moblin/Various/Settings/SettingsIngests.swift"
       ],
       "wave": 11
     },
@@ -11494,6 +11567,35 @@
       "kotlin_path": "app/src/test/java/com/moblin/android/media/haishinkit/srt/SrtSenderSuite.kt",
       "deps": [
         "Moblin/Media/HaishinKit/Srt/SrtSender.swift",
+        "MoblinTests/TestUtils.swift"
+      ],
+      "wave": 12
+    },
+    {
+      "path": "MoblinTests/Moblin/Media/Srtla/SrtlaServerSuite.swift",
+      "lines": 105,
+      "sha256": "b1bab167ce1b01c81ce7242ab274ef36b59c7ec2b0d9d04e62e8e7681089f338",
+      "imports": [
+        "AVFoundation",
+        "Testing",
+        "libsrt"
+      ],
+      "tier": "test",
+      "declared_types": [
+        "Delegate",
+        "SrtlaServerSuite"
+      ],
+      "private_types": [
+        "Delegate"
+      ],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.media.srtla",
+      "kotlin_path": "app/src/test/java/com/moblin/android/media/srtla/SrtlaServerSuite.kt",
+      "deps": [
+        "Moblin/Media/HaishinKit/Util/Atomic.swift",
+        "Moblin/Media/Srtla/Server/SrtlaServer.swift",
+        "Moblin/Various/Settings/SettingsIngests.swift",
         "MoblinTests/TestUtils.swift"
       ],
       "wave": 12
@@ -14726,8 +14828,8 @@
     },
     {
       "path": "Moblin/Media/Srtla/Server/SrtlaServer.swift",
-      "lines": 264,
-      "sha256": "a96a128fab296f0e538cc8d90c1f674a31c1972badef3cc9905038532f9aae28",
+      "lines": 283,
+      "sha256": "658465794b804ae20f8cdb665a00a1069e0715c81c384075406e23c98c9d7c39",
       "imports": [
         "AVFoundation",
         "Foundation",
@@ -14973,8 +15075,8 @@
     },
     {
       "path": "Moblin/Various/Model/ModelRemoteControlChat.swift",
-      "lines": 208,
-      "sha256": "4b7876112d5b112eb0f9303097a5de7031c66733abde6827cba90b6389e6d9ab",
+      "lines": 215,
+      "sha256": "17533c67be19f142a23e3b72c4236eb1bd0ab957c0bea85f657f4a45cca78da7",
       "imports": [
         "Foundation"
       ],
@@ -14995,6 +15097,7 @@
       "deps": [
         "Common/Various/CommonUtils.swift",
         "Moblin/RemoteControl/RemoteControlChatConfigValidation.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/Various/Model/Model.swift",
         "Moblin/Various/Model/ModelRemoteControlSettingsUpdate.swift",
         "Moblin/Various/Settings/SettingsChat.swift"
@@ -16127,8 +16230,8 @@
     },
     {
       "path": "Moblin/Media/Srtla/Server/SrtServer.swift",
-      "lines": 155,
-      "sha256": "4d30c8cda6e00efa0ba5e18c0a8fb9ab23f75fe3be662b495f086d0b21ab5d00",
+      "lines": 157,
+      "sha256": "5069e12f7eb07f07a3e5a693e622d89e6339365231dd3b2061fde4ef72ad741d",
       "imports": [
         "AVFoundation",
         "libsrt"
@@ -17431,37 +17534,6 @@
       "wave": 25
     },
     {
-      "path": "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerStreamSettingsView.swift",
-      "lines": 98,
-      "sha256": "f0751165dd512f5eea5a72c10280df54ab5ad4b3fa3a2527e7b7ec0d57954bde",
-      "imports": [
-        "Network",
-        "SwiftUI"
-      ],
-      "tier": "ui",
-      "declared_types": [
-        "SrtlaServerStreamSettingsView"
-      ],
-      "private_types": [],
-      "declared_functions": [
-        "srtlaStreamIdHelp",
-        "srtlaStreamIdError"
-      ],
-      "declared_globals": [],
-      "kotlin_package": "com.moblin.android.view.settings.ingests.srtlaserver",
-      "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/ingests/srtlaserver/SrtlaServerStreamSettingsView.kt",
-      "deps": [
-        "Moblin/Media/HaishinKit/Media/Processor.swift",
-        "Moblin/Various/Model/Model.swift",
-        "Moblin/Various/Settings/SettingsIngests.swift",
-        "Moblin/View/Settings/Ingests/RtmpServer/RtmpServerStreamSettingsView.swift",
-        "Moblin/View/Utils/NameEditView.swift",
-        "Moblin/View/Utils/TextEditNavigationView.swift",
-        "Moblin/View/Utils/UrlsView.swift"
-      ],
-      "wave": 25
-    },
-    {
       "path": "Moblin/View/Settings/Ingests/WhepClient/WhepClientStreamSettingsView.swift",
       "lines": 72,
       "sha256": "c019a8ff03fadb84a0d986fb263b1d1bca94759de2f3af69c4d6fa8c83488f12",
@@ -17579,8 +17651,8 @@
     },
     {
       "path": "Moblin/View/Settings/Ingests/RistServer/RistServerSettingsView.swift",
-      "lines": 175,
-      "sha256": "f53c47b40cc2334dd36af1e3b0abac1fd3990463b027ea0ad6c52f85eac5d06b",
+      "lines": 182,
+      "sha256": "a33eba4e68c8b5d014c72d4ae076d96073ff9fdcb9af5e88b51b87311ebed959",
       "imports": [
         "SwiftUI"
       ],
@@ -17981,8 +18053,8 @@
     },
     {
       "path": "Moblin/Various/Model/ModelRemoteControlMacros.swift",
-      "lines": 71,
-      "sha256": "020c390958ee339628e822c022503582055e093414044c5f365b2ddcd69458da",
+      "lines": 115,
+      "sha256": "032b42cfaf81ed42b445b36a9f76a0422e1c25919b1a21fa460c605c8c51d395",
       "imports": [
         "Foundation"
       ],
@@ -17991,15 +18063,17 @@
       "private_types": [],
       "declared_functions": [
         "updateMacroAction",
-        "updateMacros"
+        "updateMacro"
       ],
       "declared_globals": [],
       "kotlin_package": "com.moblin.android.various.model",
       "kotlin_path": "app/src/main/java/com/moblin/android/various/model/ModelRemoteControlMacros.kt",
       "deps": [
         "Moblin/RemoteControl/RemoteControlMacrosValidation.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/Various/Model/Model.swift",
-        "Moblin/Various/Settings/SettingsMacros.swift"
+        "Moblin/Various/Settings/SettingsMacros.swift",
+        "Moblin/Various/Utils/Utils.swift"
       ],
       "wave": 27
     },
@@ -19463,43 +19537,41 @@
       "wave": 27
     },
     {
-      "path": "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerSettingsView.swift",
-      "lines": 197,
-      "sha256": "62e89f2fffd91501c11014a5a68ce325b01d9758b21046ca0b918722f9b0d6cc",
+      "path": "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerStreamSettingsView.swift",
+      "lines": 188,
+      "sha256": "33bc4ab3c03cab021f4ebde0300c0cee4e7cd2ef3dc29f031c111747a26c4765",
       "imports": [
+        "Network",
         "SwiftUI"
       ],
       "tier": "ui",
       "declared_types": [
-        "CreateSrtlaServerStreamView",
-        "SrtlaServerSettingsView"
+        "SrtlaStreamIdentifier",
+        "SrtlaStreamIdentifierPickerView",
+        "SrtlaServerStreamSettingsView"
       ],
-      "private_types": [
-        "CreateSrtlaServerStreamView"
+      "private_types": [],
+      "declared_functions": [
+        "srtlaStreamPortHelp",
+        "srtlaStreamPortError",
+        "srtlaStreamIdHelp",
+        "srtlaStreamIdError"
       ],
-      "declared_functions": [],
       "declared_globals": [],
       "kotlin_package": "com.moblin.android.view.settings.ingests.srtlaserver",
-      "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/ingests/srtlaserver/SrtlaServerSettingsView.kt",
+      "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/ingests/srtlaserver/SrtlaServerStreamSettingsView.kt",
       "deps": [
         "Common/Various/Validate.swift",
         "Moblin/Media/HaishinKit/Media/Processor.swift",
         "Moblin/Media/HaishinKit/Rtmp/RtmpStream.swift",
+        "Moblin/Obs/ObsWebSocket.swift",
         "Moblin/Various/Model/Model.swift",
+        "Moblin/Various/Settings/Settings.swift",
         "Moblin/Various/Settings/SettingsIngests.swift",
-        "Moblin/Various/Utils/UiUtils.swift",
-        "Moblin/Various/Utils/Utils.swift",
-        "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerStreamSettingsView.swift",
-        "Moblin/View/Settings/Streams/Stream/StreamSettingsView.swift",
-        "Moblin/View/Utils/ButtonView.swift",
-        "Moblin/View/Utils/CloseToolbarView.swift",
-        "Moblin/View/Utils/CreateButtonView.swift",
-        "Moblin/View/Utils/CreateNameSectionView.swift",
-        "Moblin/View/Utils/FormFieldError.swift",
-        "Moblin/View/Utils/InfoBannerView.swift",
+        "Moblin/View/Settings/Ingests/RtmpServer/RtmpServerStreamSettingsView.swift",
         "Moblin/View/Utils/NameEditView.swift",
-        "Moblin/View/Utils/SwipeLeftToDeleteHelpView.swift",
-        "Moblin/View/Utils/TextEditNavigationView.swift"
+        "Moblin/View/Utils/TextEditNavigationView.swift",
+        "Moblin/View/Utils/UrlsView.swift"
       ],
       "wave": 27
     },
@@ -20720,36 +20792,6 @@
       "wave": 27
     },
     {
-      "path": "MoblinTests/Moblin/RemoteControl/RemoteControlSuite.swift",
-      "lines": 756,
-      "sha256": "e6cabaccdcc54e8a357d9ad2b3fec2ad388a2a5d01302fdf33db63a428fba838",
-      "imports": [
-        "Foundation",
-        "Testing",
-        "WeatherKit"
-      ],
-      "tier": "test",
-      "declared_types": [
-        "RemoteControlSuite"
-      ],
-      "private_types": [],
-      "declared_functions": [],
-      "declared_globals": [],
-      "kotlin_package": "com.moblin.android.remotecontrol",
-      "kotlin_path": "app/src/test/java/com/moblin/android/remotecontrol/RemoteControlSuite.kt",
-      "deps": [
-        "Common/Various/CommonUtils.swift",
-        "Moblin/Obs/ObsWebSocket.swift",
-        "Moblin/RemoteControl/RemoteControl.swift",
-        "Moblin/Various/Managers/GForceManager.swift",
-        "Moblin/Various/Model/ModelMoblinCloud.swift",
-        "Moblin/Various/Model/ModelTally.swift",
-        "Moblin/Various/Settings/SettingsScene.swift",
-        "Moblin/Various/Variables.swift"
-      ],
-      "wave": 27
-    },
-    {
       "path": "MoblinTests/Moblin/Various/Settings/SettingsWidgetQuickButtonControlsSuite.swift",
       "lines": 48,
       "sha256": "8b170e45b8465bc4ba765bb56359c8881383651b77bf888a4d1dde7786690e1f",
@@ -20899,8 +20941,8 @@
     },
     {
       "path": "Moblin/Various/Model/ModelRemoteControlStreams.swift",
-      "lines": 467,
-      "sha256": "549a8c31c60d116b0db7c6e35240fda167d5e3c6e4682bb36ba639d683689bde",
+      "lines": 477,
+      "sha256": "54f223023b4d2e2058babef855f74f4014cad15d89772530f19ed833560b73c7",
       "imports": [
         "Foundation"
       ],
@@ -20917,6 +20959,7 @@
       "kotlin_path": "app/src/main/java/com/moblin/android/various/model/ModelRemoteControlStreams.kt",
       "deps": [
         "Common/Various/CommonUtils.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/RemoteControl/RemoteControlStreamConfigValidation.swift",
         "Moblin/StreamingPlatforms/Doink/DoinkAuth.swift",
         "Moblin/StreamingPlatforms/Kick/KickApi.swift",
@@ -21014,39 +21057,6 @@
         "Moblin/View/Settings/GoPro/GoProSettingsView.swift",
         "Moblin/View/Utils/ButtonView.swift",
         "Moblin/View/Utils/QrCodeImageView.swift"
-      ],
-      "wave": 28
-    },
-    {
-      "path": "Moblin/View/Settings/Ingests/IngestsSettingsView.swift",
-      "lines": 83,
-      "sha256": "44a5d91a13a014f27979de2b0216f0d4a5c5211744dcbb597255066309f47bfa",
-      "imports": [
-        "SwiftUI"
-      ],
-      "tier": "ui",
-      "declared_types": [
-        "IngestsSettingsView"
-      ],
-      "private_types": [],
-      "declared_functions": [],
-      "declared_globals": [],
-      "kotlin_package": "com.moblin.android.view.settings.ingests",
-      "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/ingests/IngestsSettingsView.kt",
-      "deps": [
-        "Moblin/Various/Model/Model.swift",
-        "Moblin/Various/Settings/Settings.swift",
-        "Moblin/Various/Utils/UiUtils.swift",
-        "Moblin/View/Settings/Ingests/MobcamClient/MobcamClientSettingsView.swift",
-        "Moblin/View/Settings/Ingests/RistServer/RistServerSettingsView.swift",
-        "Moblin/View/Settings/Ingests/RtmpServer/RtmpServerSettingsView.swift",
-        "Moblin/View/Settings/Ingests/RtspClient/RtspClientSettingsView.swift",
-        "Moblin/View/Settings/Ingests/SrtClient/SrtClientSettingsView.swift",
-        "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerSettingsView.swift",
-        "Moblin/View/Settings/Ingests/WhepClient/WhepClientSettingsView.swift",
-        "Moblin/View/Settings/Ingests/WhipServer/WhipServerSettingsView.swift",
-        "Moblin/View/Settings/WiFiAware/WiFiAwareSettingsView.swift",
-        "Moblin/View/Utils/TradingCardView.swift"
       ],
       "wave": 28
     },
@@ -21791,6 +21801,80 @@
       "wave": 30
     },
     {
+      "path": "Moblin/View/Settings/Ingests/IngestsSettingsView.swift",
+      "lines": 83,
+      "sha256": "44a5d91a13a014f27979de2b0216f0d4a5c5211744dcbb597255066309f47bfa",
+      "imports": [
+        "SwiftUI"
+      ],
+      "tier": "ui",
+      "declared_types": [
+        "IngestsSettingsView"
+      ],
+      "private_types": [],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.view.settings.ingests",
+      "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/ingests/IngestsSettingsView.kt",
+      "deps": [
+        "Moblin/Various/Model/Model.swift",
+        "Moblin/Various/Settings/Settings.swift",
+        "Moblin/Various/Utils/UiUtils.swift",
+        "Moblin/View/Settings/Ingests/MobcamClient/MobcamClientSettingsView.swift",
+        "Moblin/View/Settings/Ingests/RistServer/RistServerSettingsView.swift",
+        "Moblin/View/Settings/Ingests/RtmpServer/RtmpServerSettingsView.swift",
+        "Moblin/View/Settings/Ingests/RtspClient/RtspClientSettingsView.swift",
+        "Moblin/View/Settings/Ingests/SrtClient/SrtClientSettingsView.swift",
+        "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerSettingsView.swift",
+        "Moblin/View/Settings/Ingests/WhepClient/WhepClientSettingsView.swift",
+        "Moblin/View/Settings/Ingests/WhipServer/WhipServerSettingsView.swift",
+        "Moblin/View/Settings/WiFiAware/WiFiAwareSettingsView.swift",
+        "Moblin/View/Utils/TradingCardView.swift"
+      ],
+      "wave": 30
+    },
+    {
+      "path": "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerSettingsView.swift",
+      "lines": 258,
+      "sha256": "aac5e08c0dd62a9945ae873cc9356dd3b11740bfaccec68dac56c4513f0e81aa",
+      "imports": [
+        "SwiftUI"
+      ],
+      "tier": "ui",
+      "declared_types": [
+        "CreateSrtlaServerStreamView",
+        "SrtlaServerSettingsView"
+      ],
+      "private_types": [
+        "CreateSrtlaServerStreamView"
+      ],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.view.settings.ingests.srtlaserver",
+      "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/ingests/srtlaserver/SrtlaServerSettingsView.kt",
+      "deps": [
+        "Common/Various/Validate.swift",
+        "Moblin/Media/HaishinKit/Media/Processor.swift",
+        "Moblin/Media/HaishinKit/Rtmp/RtmpStream.swift",
+        "Moblin/Various/Model/Model.swift",
+        "Moblin/Various/Settings/SettingsIngests.swift",
+        "Moblin/Various/Utils/UiUtils.swift",
+        "Moblin/Various/Utils/Utils.swift",
+        "Moblin/View/Settings/Ingests/SrtlaServer/SrtlaServerStreamSettingsView.swift",
+        "Moblin/View/Settings/Streams/Stream/StreamSettingsView.swift",
+        "Moblin/View/Utils/ButtonView.swift",
+        "Moblin/View/Utils/CloseToolbarView.swift",
+        "Moblin/View/Utils/CreateButtonView.swift",
+        "Moblin/View/Utils/CreateNameSectionView.swift",
+        "Moblin/View/Utils/FormFieldError.swift",
+        "Moblin/View/Utils/InfoBannerView.swift",
+        "Moblin/View/Utils/NameEditView.swift",
+        "Moblin/View/Utils/SwipeLeftToDeleteHelpView.swift",
+        "Moblin/View/Utils/TextEditNavigationView.swift"
+      ],
+      "wave": 30
+    },
+    {
       "path": "Moblin/View/Settings/Keyboard/KeyboardSettingsView.swift",
       "lines": 131,
       "sha256": "1984f2007736a8ba2c6fc86c9a07df017b8a369f664c08cee60ceee30ffb2ac5",
@@ -22189,6 +22273,37 @@
         "Moblin/View/Settings/MediaPlayer/MediaPlayerSettingsView.swift",
         "Moblin/View/Utils/TextEditView.swift",
         "Moblin/View/Utils/TextItemView.swift"
+      ],
+      "wave": 30
+    },
+    {
+      "path": "MoblinTests/Moblin/RemoteControl/RemoteControlSuite.swift",
+      "lines": 789,
+      "sha256": "4781886ec7d1b9e7f8e1dc9ec6117b302ddc43c956915fd3d079c361396e1bf7",
+      "imports": [
+        "Foundation",
+        "Testing",
+        "WeatherKit"
+      ],
+      "tier": "test",
+      "declared_types": [
+        "RemoteControlSuite"
+      ],
+      "private_types": [],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.remotecontrol",
+      "kotlin_path": "app/src/test/java/com/moblin/android/remotecontrol/RemoteControlSuite.kt",
+      "deps": [
+        "Common/Various/CommonUtils.swift",
+        "Moblin/Obs/ObsWebSocket.swift",
+        "Moblin/RemoteControl/RemoteControl.swift",
+        "Moblin/Various/Managers/GForceManager.swift",
+        "Moblin/Various/Model/ModelMoblinCloud.swift",
+        "Moblin/Various/Model/ModelRemoteControlMacros.swift",
+        "Moblin/Various/Model/ModelTally.swift",
+        "Moblin/Various/Settings/SettingsScene.swift",
+        "Moblin/Various/Variables.swift"
       ],
       "wave": 30
     },
@@ -23165,8 +23280,8 @@
     },
     {
       "path": "Moblin/RemoteControl/RemoteControl.swift",
-      "lines": 1638,
-      "sha256": "708b836be0ecf76ffd13e7ad8394f4374ceb50cdbf7f6aa4fb3d95c58e96a82c",
+      "lines": 1646,
+      "sha256": "9f1d2bfc6b0ebab550011d1d3ac926cffa9d45dc781faea45e650972f5f58bf6",
       "imports": [
         "AVFoundation",
         "CoreLocation",
@@ -23273,6 +23388,7 @@
       "deps": [
         "Common/Various/CommonUtils.swift",
         "Moblin/Integrations/WorkoutDevice/WorkoutDeviceRunning.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/StreamingPlatforms/Platform.swift",
         "Moblin/Various/ChatPost.swift",
         "Moblin/Various/Managers/GForceManager.swift",
@@ -23294,8 +23410,8 @@
     },
     {
       "path": "Moblin/RemoteControl/RemoteControlMacrosValidation.swift",
-      "lines": 68,
-      "sha256": "c6cb5feab03d0d536e075c3c7d99c6da7d450035c0e0afbbefcd6e628df77cb9",
+      "lines": 63,
+      "sha256": "11eae20868f433905ef7ec102e2fec5eee883c0a5f59c0da77028643de454816",
       "imports": [
         "Foundation"
       ],
@@ -23303,7 +23419,8 @@
       "declared_types": [],
       "private_types": [],
       "declared_functions": [
-        "isValidRemoteControlMacrosUpdate"
+        "isValidRemoteControlMacroUpdate",
+        "isValidRemoteControlMacrosOrder"
       ],
       "declared_globals": [],
       "kotlin_package": "com.moblin.android.remotecontrol",
@@ -23456,9 +23573,38 @@
       "wave": 37
     },
     {
+      "path": "MoblinTests/Moblin/RemoteControl/RemoteControlPatchSuite.swift",
+      "lines": 360,
+      "sha256": "58318d5b20e83652ab232da66f5074f5802af1a8d40ed8d7acf9cf3cae7edf9f",
+      "imports": [
+        "Foundation",
+        "Testing"
+      ],
+      "tier": "test",
+      "declared_types": [
+        "RemoteControlPatchSuite"
+      ],
+      "private_types": [],
+      "declared_functions": [],
+      "declared_globals": [],
+      "kotlin_package": "com.moblin.android.remotecontrol",
+      "kotlin_path": "app/src/test/java/com/moblin/android/remotecontrol/RemoteControlPatchSuite.kt",
+      "deps": [
+        "Moblin/Media/HaishinKit/Media/Processor.swift",
+        "Moblin/Obs/ObsWebSocket.swift",
+        "Moblin/RemoteControl/RemoteControl.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
+        "Moblin/Various/Settings/SettingsChat.swift",
+        "Moblin/Various/Settings/SettingsMacros.swift",
+        "Moblin/Various/Settings/SettingsScene.swift",
+        "Moblin/Various/Settings/SettingsStream.swift"
+      ],
+      "wave": 37
+    },
+    {
       "path": "Moblin/RemoteControl/RemoteControlStreamer.swift",
-      "lines": 685,
-      "sha256": "05ee9d9a7e485eda74f7e3a71d20639ab6f576055a25cd1c843eaafca25ee478",
+      "lines": 715,
+      "sha256": "2c286f31e5a74db4c0988c272fc0952d70acd44ad4938f044cd93c62c1bcacae",
       "imports": [
         "Foundation",
         "Network"
@@ -23479,6 +23625,7 @@
       "deps": [
         "Common/Various/CommonUtils.swift",
         "Moblin/RemoteControl/RemoteControl.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/Various/MainTimer.swift",
         "Moblin/Various/Model/ModelRemoteControlMacros.swift",
         "Moblin/Various/Network/WebSocketClient.swift",
@@ -23872,8 +24019,8 @@
     },
     {
       "path": "MoblinTests/Moblin/RemoteControl/RemoteControlMacrosValidationSuite.swift",
-      "lines": 209,
-      "sha256": "0c001b205c531b4f1f19127c86dea8971163ab875bdf6add0a8a281b5bf47fd5",
+      "lines": 231,
+      "sha256": "1611cb2c4a9f1fe4ab9b5a5457875171757dca9606db82516a407c36c2da1880",
       "imports": [
         "Foundation",
         "Testing"
@@ -24272,8 +24419,8 @@
     },
     {
       "path": "Moblin/Various/Model/ModelMoblinCloud.swift",
-      "lines": 1173,
-      "sha256": "cb00ac7cc618dd8c6a602d2a80d25782a53477a8b526cb762510ea8f19b4b6f7",
+      "lines": 1205,
+      "sha256": "485ca160ce67ddb26049afad34242c5c62bf1b6fa3f8bf54ab08ffcb254f0d1e",
       "imports": [
         "Collections",
         "CoreLocation",
@@ -24313,6 +24460,7 @@
       "deps": [
         "Common/Various/CommonUtils.swift",
         "Moblin/RemoteControl/RemoteControl.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/RemoteControl/RemoteControlStreamer.swift",
         "Moblin/StreamingPlatforms/YouTube/YouTubeLiveChat.swift",
         "Moblin/Various/ChatPost.swift",
@@ -24334,8 +24482,8 @@
     },
     {
       "path": "Moblin/Various/Model/ModelRemoteControl.swift",
-      "lines": 1791,
-      "sha256": "676810c4c4bcb24e75e645cb702d97b8e3ead3d6bfca7cd9b603f60b473d6dd6",
+      "lines": 1863,
+      "sha256": "1009cf91aafdc49857db853499942231cd21e553ffd1224378d9e4b45cb7edfa",
       "imports": [
         "AVFoundation",
         "CoreLocation",
@@ -24358,6 +24506,7 @@
         "Moblin/Integrations/OpenAi/OpenAi.swift",
         "Moblin/RemoteControl/RemoteControl.swift",
         "Moblin/RemoteControl/RemoteControlAssistant.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/RemoteControl/RemoteControlRelay.swift",
         "Moblin/RemoteControl/RemoteControlStreamer.swift",
         "Moblin/RemoteControl/RemoteControlWeb.swift",
@@ -26073,8 +26222,8 @@
     },
     {
       "path": "Moblin/Various/Model/ModelRemoteControlScenes.swift",
-      "lines": 220,
-      "sha256": "b84cf13512c5088b571f7d1ba80e6513674c3bc203a53e0fa6a28c4893b758fd",
+      "lines": 240,
+      "sha256": "c84709ca2cef78a281ac6c57ac4f8f8f3b9de192d1e28b3ec0a3311e20b0d635",
       "imports": [
         "AVFoundation",
         "Foundation",
@@ -26089,6 +26238,7 @@
       "kotlin_path": "app/src/main/java/com/moblin/android/various/model/ModelRemoteControlScenes.kt",
       "deps": [
         "Moblin/RemoteControl/RemoteControl.swift",
+        "Moblin/RemoteControl/RemoteControlPatch.swift",
         "Moblin/RemoteControl/RemoteControlSceneConfigValidation.swift",
         "Moblin/Various/Model/Model.swift",
         "Moblin/Various/Network/NetworkUtils.swift",

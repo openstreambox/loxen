@@ -2502,13 +2502,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "MoblinTests/Moblin/Various/Utils/ChatLineViewSuite.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: d2ff56ca-75d7-45dc-8fcc-4d16fd3f68be) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "5e5da4a90eb02ebb153b70f78298fcabff96dfbe0a55f83b8470bdb74b178a13",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "test",
     "kotlin_path": "app/src/test/java/com/moblin/android/various/utils/ChatLineViewSuite.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:31+00:00"
+    "notes": [
+      "Swift added `view.layer.displayIfNeeded()` inside the render helper; the Android render helper is hand-written and draws synchronously via `View.draw(canvas)`, so no deferred layer display exists and the Kotlin file is unchanged.",
+      "The rest of the Swift diff is identical to the previous revision, so every Kotlin line is kept byte-identical."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 38929,
+    "tokens_out": 1317,
+    "seconds": 5.1,
+    "ported_at": "2026-12-26T19:10:36+00:00"
   },
   "MoblinTests/Moblin/Various/Utils/UtilsSuite.swift": {
     "status": "ok",
@@ -2938,13 +2948,23 @@
     "ported_at": "2026-10-04T22:50:08+00:00"
   },
   "Moblin/Integrations/Emotes/Seventv.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 35f57ab1-dbc4-4ca3-877f-29076468d1cb) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "25bc29df4a0068f056fba0b589c6e5f7b6454c57a9bf442269812752f18cb0c6",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "logic",
     "kotlin_path": "app/src/main/java/com/moblin/android/integrations/emotes/Seventv.kt",
-    "previous_commit": "5f7d6d88b697ac0fb5b371166e29a2844f98c429",
-    "ported_at": "2026-12-25T20:16:33+00:00"
+    "notes": [
+      "Swift diff only removed a commented-out line; no Kotlin change needed.",
+      "File returned unchanged."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 35166,
+    "tokens_out": 1520,
+    "seconds": 4.3,
+    "ported_at": "2026-12-26T19:10:45+00:00"
   },
   "Moblin/StreamingPlatforms/Soop/SoopPlatformStatus.swift": {
     "status": "ok",
@@ -3689,13 +3709,23 @@
     "ported_at": "2026-09-29T09:10:56+00:00"
   },
   "Moblin/StreamingPlatforms/OpenStreamingPlatform/OpenStreamingPlatformChat.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: ea2b5d00-485b-4cc8-ba4d-97b2d31940ef) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "77a8e5ef810eff93b6b8b0b55594face2caac8a8ef6ccc2a84b13f7af16f5b2f",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "logic",
     "kotlin_path": "app/src/main/java/com/moblin/android/streamingplatforms/openstreamingplatform/OpenStreamingPlatformChat.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:56+00:00"
+    "notes": [
+      "The Swift diff only removes a commented-out logger line in sendString; Kotlin has no comments and the sendString body is unaffected, so the file is unchanged.",
+      "No declarations, imports or bodies were added, removed or renamed."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 52390,
+    "tokens_out": 3580,
+    "seconds": 8.2,
+    "ported_at": "2026-12-26T19:15:05+00:00"
   },
   "MoblinTests/Moblin/StreamingPlatforms/Twitch/TwitchChatSuite.swift": {
     "status": "ok",
@@ -4669,13 +4699,23 @@
     "ported_at": "2026-10-30T23:19:04+00:00"
   },
   "Moblin/Obs/ObsWebSocket.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 51a6cfd5-4db0-44e0-b6c0-dd4564f2feb3) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "f06cba28ae2b322b9097a649cb016257b6ae4f613f2fec00087ed2da737ba5d8",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "platform",
     "kotlin_path": "app/src/main/java/com/moblin/android/obs/ObsWebSocket.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:36+00:00"
+    "notes": [
+      "The Swift diff only deletes two commented-out lines inside Hello; no Kotlin changes were required and the file is unchanged.",
+      "Hello data class already contained only the authentication field, matching the new Swift struct."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 51617,
+    "tokens_out": 9034,
+    "seconds": 18.1,
+    "ported_at": "2026-12-26T19:11:19+00:00"
   },
   "Moblin/Various/ChatTextToSpeech.swift": {
     "status": "error",
@@ -4748,13 +4788,23 @@
     "ported_at": "2026-12-25T20:16:42+00:00"
   },
   "Moblin/Moblink/MoblinkStreamer.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 185071b2-0e78-4516-bc90-16d3d1bf3792) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "57c8d9a9769f47d12a1b24d485d6fce31d94ffcde6414505fd922c227a1fffc2",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "platform",
     "kotlin_path": "app/src/main/java/com/moblin/android/moblink/MoblinkStreamer.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:39+00:00"
+    "notes": [
+      "Swift diff only removes two commented-out logger lines; the Kotlin port never contained those comments, so no code change is needed.",
+      "File is returned unchanged."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 46241,
+    "tokens_out": 5324,
+    "seconds": 11.0,
+    "ported_at": "2026-12-26T19:11:42+00:00"
   },
   "Moblin/Media/HaishinKit/Rtmp/RtmpSocket.swift": {
     "status": "ok",
@@ -4880,13 +4930,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "Moblin/Integrations/Dji/DjiDevice/DjiDevice.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 1337cd62-5f23-4a7f-8e79-3078c3ec03b7) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "697f7894f3f5dc17c4e3fdad6b699a62c0b07c4c6988a1f385b605519dad9d51",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "platform",
     "kotlin_path": "app/src/main/java/com/moblin/android/integrations/dji/djidevice/DjiDevice.kt",
-    "previous_commit": "5f7d6d88b697ac0fb5b371166e29a2844f98c429",
-    "ported_at": "2026-12-25T20:16:54+00:00"
+    "notes": [
+      "The Swift diff only deleted a commented-out debug log line; comments are not emitted in Kotlin, so no Kotlin code changes.",
+      "The Kotlin file is returned byte-identical to the current version."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 55203,
+    "tokens_out": 4748,
+    "seconds": 10.5,
+    "ported_at": "2026-12-26T19:14:55+00:00"
   },
   "Moblin/Media/WiFiAware/WiFiAwareSender.swift": {
     "status": "ok",
@@ -7646,13 +7706,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "Moblin/Media/RtmpServer/RtmpServer.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 8d04c518-e70c-434b-b219-4cbdf0e17694) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "365635657dda676fef5e161606c7f2513d87e29b84e99c598c641137c2815933",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "media",
     "kotlin_path": "app/src/main/java/com/moblin/android/media/rtmpserver/RtmpServer.kt",
-    "previous_commit": "ad7072c6ada394a432fcc121ca00bc08a85fa414",
-    "ported_at": "2026-12-25T20:17:01+00:00"
+    "notes": [
+      "The Swift diff only deletes a commented-out line (options.noDelay = true); the Kotlin port uses java.net.ServerSocket directly, so no Kotlin change is needed.",
+      "Kotlin file returned byte-identical to the current version."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 39094,
+    "tokens_out": 1758,
+    "seconds": 4.4,
+    "ported_at": "2026-12-26T19:15:54+00:00"
   },
   "Moblin/StreamingPlatforms/Twitch/TwitchAuth.swift": {
     "status": "ok",
@@ -8430,13 +8500,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "Moblin/View/Settings/SaveReset/SettingsSaveView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 7d941dcd-fa3f-48e0-8022-c625d785135b) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "869ce7cd29c6d8369c10d60cc1e55ecfdc244ba461496c30ca676cf7db622bec",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/savereset/SettingsSaveView.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:47+00:00"
+    "notes": [
+      "The Swift diff only changes @State var to @State private var; Kotlin has no access-level equivalent, so the Kotlin file is unchanged.",
+      "The existing Android implementation keeps HCenter outside the branch and a LaunchedEffect on showSaved for the 3 second reset; both are preserved byte-identical."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 39019,
+    "tokens_out": 409,
+    "seconds": 1.9,
+    "ported_at": "2026-12-26T19:13:31+00:00"
   },
   "Moblin/View/Settings/SaveReset/SettingsResetView.swift": {
     "status": "error",
@@ -8826,13 +8906,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "Moblin/View/Utils/QrCodeImageView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: cf01bf8e-8a65-48ca-a1da-1367b6cd12d5) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "28dee927b069b62fff59fdbf7bef6ac843827155f7718b69c871afdfa4583cdd",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/utils/QrCodeImageView.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:48+00:00"
+    "notes": [
+      "The Swift diff only changed `@State var isFullScreen` to `@State private var isFullScreen`; the Kotlin state is a composable-local `var isFullScreen by remember { mutableStateOf(false) }`, so no Kotlin change is needed and the file is returned unchanged.",
+      "Interaction between the QR image tap and the full-screen cover stays as previously ported."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 38206,
+    "tokens_out": 1208,
+    "seconds": 3.9,
+    "ported_at": "2026-12-26T19:13:48+00:00"
   },
   "Moblin/View/Utils/MultiLineTextFieldView.swift": {
     "status": "ok",
@@ -8893,13 +8983,23 @@
     "ported_at": "2026-09-25T08:56:33+00:00"
   },
   "Moblin/View/Stream/Overlay/Right/VideoPreviewView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: c159611a-cfd6-43df-ad1f-0cb16f81c13d) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "c67430b3f26d476476f4948250879ce5108fb30daea9e35b487f1e78643fba13",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "media",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/stream/overlay/right/VideoPreviewView.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:58+00:00"
+    "notes": [
+      "The Swift diff only removes `.scrollIndicators(.hidden)`; Compose's LazyRow draws no scroll indicator by default and the Kotlin file had no counterpart, so the Kotlin file is unchanged.",
+      "No new declarations were introduced, so the file content is byte-identical to the previous translation."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 46942,
+    "tokens_out": 1378,
+    "seconds": 3.9,
+    "ported_at": "2026-12-26T19:15:19+00:00"
   },
   "Moblin/View/Settings/ImportExport/ImportExportSettingsView.swift": {
     "status": "ok",
@@ -9173,12 +9273,12 @@
   },
   "Moblin/VideoEffects/VTuber/VTuberLive2DEffect.swift": {
     "status": "error",
-    "error": "402 Insufficient Balance (request_id: 7fb0863a-8706-4248-b040-a26eb159a0f7) (path: /anthropic/v1/messages, type: billing_error)",
+    "error": "the response had no kotlin block",
     "sha256": "a6dcaa663c5ed1f08236e8eed7b7ab65ab675a40b62e2ede17fa6517d2699f38",
     "tier": "media",
     "kotlin_path": "app/src/main/java/com/moblin/android/videoeffects/vtuber/VTuberLive2DEffect.kt",
     "previous_commit": "d0b4c451c8a9923e22dc4e572b2ca93f82a44265",
-    "ported_at": "2026-12-25T20:16:51+00:00"
+    "ported_at": "2026-12-26T19:14:28+00:00"
   },
   "Moblin/Media/HaishinKit/Mpeg/MpegTsWriter.swift": {
     "status": "error",
@@ -9298,13 +9398,23 @@
     "ported_at": "2026-10-22T22:50:18+00:00"
   },
   "Moblin/Media/HaishinKit/Srt/SrtStreamOfficial.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 0a2d8d33-3c8a-4cd5-9399-60ad3701f8ea) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "6c29204e001e2af86666dcb7af2221462251f7b7b866e7e265e61f960f081496",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "media",
     "kotlin_path": "app/src/main/java/com/moblin/android/media/haishinkit/srt/SrtStreamOfficial.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:16:54+00:00"
+    "notes": [
+      "Only visibility of srtStreamDelegate changed: added private to the property in Kotlin.",
+      "All Android-specific hooks and translations remain untouched."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 45985,
+    "tokens_out": 1936,
+    "seconds": 4.8,
+    "ported_at": "2026-12-26T19:14:53+00:00"
   },
   "Moblin/Various/Model/ModelMoblink.swift": {
     "status": "error",
@@ -9973,13 +10083,24 @@
     "ported_at": "2026-12-25T20:17:01+00:00"
   },
   "Moblin/MoblinApp.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 7c5c50ab-509f-4a9e-9340-b18b38bc51b3) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "431d08f56fb81888bc6d61b8d38148926ac9c1234a6618e98f82fc2f3a6dc4ee",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/MoblinApp.kt",
-    "previous_commit": "1f0fe6374d291c65db556df9029a150d8d993694",
-    "ported_at": "2026-12-25T20:17:13+00:00"
+    "notes": [
+      "Swift diff adds `private` to the AppDelegate adaptor property and adds `.scrollIndicators(.never)` to the main and external-display bodies; the Kotlin file models neither adaptor property nor a scroll container, so no Kotlin code changes are needed.",
+      "`.scrollIndicators(.never)` has no Compose counterpart here: MainView/ExternalDisplayView are not wrapped in a Compose scroll container, so indicators cannot appear.",
+      "All other lines, imports and platform hooks are unchanged from the previous port."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 48426,
+    "tokens_out": 1712,
+    "seconds": 5.0,
+    "ported_at": "2026-12-26T19:18:10+00:00"
   },
   "Moblin/VideoEffects/BingoCardEffect.swift": {
     "status": "ok",
@@ -10007,13 +10128,23 @@
     "ported_at": "2026-09-23T19:48:58+00:00"
   },
   "Moblin/Media/RtmpServer/RtmpServerChunkStream.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 923f56c5-e040-4925-bbaa-e9c20776f1b2) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "121bdc857a1e32e6b719d4fb9609409ce5e3b0ffb2d5f98c2d14bca70ff7319e",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "media",
     "kotlin_path": "app/src/main/java/com/moblin/android/media/rtmpserver/RtmpServerChunkStream.kt",
-    "previous_commit": "5f7d6d88b697ac0fb5b371166e29a2844f98c429",
-    "ported_at": "2026-12-25T20:17:11+00:00"
+    "notes": [
+      "The Swift change only deletes two commented-out logger calls; no Kotlin code changes were needed.",
+      "The Kotlin file is returned byte-identical to the previous translation."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 69095,
+    "tokens_out": 6780,
+    "seconds": 13.5,
+    "ported_at": "2026-12-26T19:17:54+00:00"
   },
   "Moblin/Various/Model/ModelChat.swift": {
     "status": "error",
@@ -10408,13 +10539,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "Moblin/View/Settings/Streams/Stream/Snapshot/StreamSnapshotSettingsView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: d830fbce-4bcd-4b58-8293-196146405937) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "7d7bd531bb5ce9f7c6defc1e82a48f1ca39e1444630878a5f96840e7caa4fafe",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/streams/stream/snapshot/StreamSnapshotSettingsView.kt",
-    "previous_commit": "44882cf528418c3ac4a90da77e5eedb898421861",
-    "ported_at": "2026-12-25T20:17:24+00:00"
+    "notes": [
+      "The Swift diff only adds `private` to the two submit helpers; in Kotlin they are already local functions inside the composable, so no change was needed.",
+      "The Kotlin file is returned byte-identical to the previous translation."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 50241,
+    "tokens_out": 1217,
+    "seconds": 3.5,
+    "ported_at": "2026-12-26T19:20:28+00:00"
   },
   "Moblin/View/Settings/Store/StoreSettingsView.swift": {
     "status": "error",
@@ -10852,13 +10993,23 @@
     "ported_at": "2026-12-25T20:17:07+00:00"
   },
   "Moblin/View/Settings/DeepLinkCreator/DeepLinkCreatorSettingsView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: c7160102-37a2-4f6f-8d81-382b9f50bacf) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "4d8740f8ee8523ef03af5ffecd402daf4a1403ada84804772f0cf5b4a7014c02",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/deeplinkcreator/DeepLinkCreatorSettingsView.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:17:28+00:00"
+    "notes": [
+      "The only Swift change is making @State private; Kotlin has no visibility modifier for a local remember-mutableState variable, so the Kotlin file is unchanged.",
+      "All previously hand-written Android behaviour (ClipboardManager copy, LaunchedEffect on toggle changes, LocalConfiguration width for QR code height) is preserved byte-identically."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 45611,
+    "tokens_out": 2620,
+    "seconds": 6.8,
+    "ported_at": "2026-12-26T19:21:22+00:00"
   },
   "Moblin/VideoEffects/Text/TextEffect.swift": {
     "status": "ok",
@@ -11181,13 +11332,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "Moblin/View/Utils/BannersView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: d91d28cb-9446-426b-a313-10492f49b87d) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "9fcc23e1f8ffbdfa70114a46b8e6c800dc82aeabe0c821053aa1631d553ad3da",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/utils/BannersView.kt",
-    "previous_commit": "44882cf528418c3ac4a90da77e5eedb898421861",
-    "ported_at": "2026-12-25T20:17:08+00:00"
+    "notes": [
+      "The Swift diff only drops showsIndicators: false from ScrollView; Compose's verticalScroll has no indicator parameter, so the Kotlin file needs no change and is returned byte-identical.",
+      "No top-level Kotlin types are declared in this file; it only declares private composables and helpers plus the public BannersView composable."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 49586,
+    "tokens_out": 4837,
+    "seconds": 10.4,
+    "ported_at": "2026-12-26T19:17:39+00:00"
   },
   "Moblin/View/Settings/Ingests/RtmpServer/RtmpServerSettingsView.swift": {
     "status": "error",
@@ -11396,13 +11557,23 @@
     "ported_at": "2026-11-08T23:12:58+00:00"
   },
   "Moblin/View/Stream/Overlay/Right/ReplayView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: e2a77020-c86e-40bb-a4e2-a28d61084b73) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "74eca2db56339c055b21d1ea0548154f743af2829c365e3e4b6fdf3f336aea77",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/stream/overlay/right/ReplayView.kt",
-    "previous_commit": "4a741f572d6a1f8ce8772a5fe71f035cc97a1bff",
-    "ported_at": "2026-12-25T20:17:25+00:00"
+    "notes": [
+      "The Swift diff only removes `.scrollIndicators(.hidden)` from ReplayHistory; the current Kotlin already has no scroll-indicator call (Compose LazyRow draws none by default), so the Kotlin file is unchanged.",
+      "All hand-written Android deviations (Slider instead of SwiftUI Slider binding, material Icon/ProgressIndicator, LocalModel defaults) are preserved byte-identical."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 51686,
+    "tokens_out": 4061,
+    "seconds": 10.3,
+    "ported_at": "2026-12-26T19:20:46+00:00"
   },
   "Moblin/Various/Model/ModelRecording.swift": {
     "status": "error",
@@ -11821,13 +11992,23 @@
     "ported_at": "2026-12-25T20:17:22+00:00"
   },
   "Moblin/View/Settings/MediaPlayer/MediaPlayerSettingsView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 7d42f0d1-7bde-4d36-9417-96be217fb008) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "8640bb24d86a7b127d9fab3e44054974406bee98d2462852c4e6f514672a3eba",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/mediaplayer/MediaPlayerSettingsView.kt",
-    "previous_commit": "c2b8fd91a8136b0e138e1d5ee7d5f71fd59c5e73",
-    "ported_at": "2026-12-25T20:17:23+00:00"
+    "notes": [
+      "Swift change only narrows `selectedVideoItem` to `@State private var`; it is a composable-local `remember` state in Kotlin, where local variables cannot carry visibility modifiers, so the Kotlin file is unchanged.",
+      "No declarations were added, removed or moved, so all existing Android hooks (PhotosPicker, DocumentPicker.loadMovie, picker launcher) stay byte-identical."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 50313,
+    "tokens_out": 1625,
+    "seconds": 4.9,
+    "ported_at": "2026-12-26T19:20:08+00:00"
   },
   "Moblin/View/Settings/Location/LocationSettingsView.swift": {
     "status": "error",
@@ -12377,13 +12558,23 @@
     "ported_at": "2026-12-25T20:17:43+00:00"
   },
   "Moblin/Various/Model/ModelMacros.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 7bf5ed2b-f77e-48b3-8c42-85b0dd2f3d44) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "b9f7ce2792accf437f909018e95caf99e109a08d01b3d50389747d1d3fa50f50",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "media",
     "kotlin_path": "app/src/main/java/com/moblin/android/various/model/ModelMacros.kt",
-    "previous_commit": "04a17f4a153da0dbf84fb9ea22cc9978b85c8933",
-    "ported_at": "2026-12-25T20:17:47+00:00"
+    "notes": [
+      "The Swift diff only removes an iOS 17 availability guard in executeReaction; the Kotlin file never had it, so the file is unchanged.",
+      "All members are top-level extension functions on Model; no top-level types are declared."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 53557,
+    "tokens_out": 4613,
+    "seconds": 9.7,
+    "ported_at": "2026-12-26T19:24:14+00:00"
   },
   "Moblin/Various/Model/ModelMediaPlayer.swift": {
     "status": "error",
@@ -12395,16 +12586,26 @@
     "ported_at": "2026-12-25T20:17:42+00:00"
   },
   "Moblin/View/Settings/StreamDeck/StreamDeckLayoutSettingsView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 51b8dd11-60d2-4047-9cc8-4da734876923) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "e1a08f31f358bdbdcdb6d292acd2c895b33406818cc5ee51b217a77e84e0b8e6",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/streamdeck/StreamDeckLayoutSettingsView.kt",
+    "notes": [
+      "The Swift diff only adds `private` to `@State selectedIndex`; in Kotlin `selectedIndex` is already a composable-local `remember { mutableStateOf(0) }`, so no code change is needed.",
+      "Kotlin file returned byte-identical to the current version."
+    ],
+    "unsupported": [],
     "apple_only": [
       "ColorPicker -> TODO(\"ColorPicker has no Compose counterpart\")"
     ],
-    "previous_commit": "0292c5e7efcc2e9519f7f0927ab7b89596094758",
-    "ported_at": "2026-12-25T20:17:44+00:00"
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 56404,
+    "tokens_out": 4920,
+    "seconds": 10.2,
+    "ported_at": "2026-12-26T19:23:37+00:00"
   },
   "Moblin/RemoteControl/RemoteControl.swift": {
     "status": "error",
@@ -12436,13 +12637,23 @@
     "ported_at": "2026-10-06T23:23:43+00:00"
   },
   "Moblin/View/ControlBar/ControlBarLandscapeView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: d8f5404e-3997-474d-a3c7-e0c8667f6c7d) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "3c4de3a97d7e6a992d79f0f8c6e2205a8eee4a426090ea5a92e4c6c68392b587",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/controlbar/ControlBarLandscapeView.kt",
-    "previous_commit": "ba625a7df18250057619eb31b88b7c0cdc5f9d13",
-    "ported_at": "2026-12-25T20:17:46+00:00"
+    "notes": [
+      "The Swift diff only removed three .scrollIndicators modifiers; Compose has no scroll indicator modifiers in this file's translation, so the Kotlin file is unchanged.",
+      "No other Swift change requires a Kotlin edit; all existing Android hooks and deviations are preserved byte-identical."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 51213,
+    "tokens_out": 4976,
+    "seconds": 10.6,
+    "ported_at": "2026-12-26T19:23:59+00:00"
   },
   "Moblin/Various/Settings/SettingsMacros.swift": {
     "status": "error",
@@ -12502,13 +12713,23 @@
     "ported_at": "2026-11-08T23:13:43+00:00"
   },
   "Moblin/View/ControlBar/ControlBarPortraitView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 9909947a-8d09-46f3-a7df-cac74dc71187) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "1cf3af2ac2d4e8b2ef7104a55d278c61d5e44ad50118c6be1b2df88d5d2d4c1f",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/controlbar/ControlBarPortraitView.kt",
-    "previous_commit": "ba625a7df18250057619eb31b88b7c0cdc5f9d13",
-    "ported_at": "2026-12-25T20:17:48+00:00"
+    "notes": [
+      "The Swift diff only removes .scrollIndicators modifiers; Compose and EndAnchoredScrollView draw no scroll indicators, so the Kotlin file is unchanged.",
+      "The private fling behavior class stands in for the iOS 17 ScrollTargetBehavior and keeps the Android scroll position handling intact."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 49287,
+    "tokens_out": 4221,
+    "seconds": 10.2,
+    "ported_at": "2026-12-26T19:24:15+00:00"
   },
   "Moblin/View/Settings/SelfieStick/SelfieStickSettingsView.swift": {
     "status": "ok",
@@ -12568,13 +12789,23 @@
     "ported_at": "2026-12-25T20:17:46+00:00"
   },
   "Moblin/View/ControlBar/RemoteControlAssistant/ControlBarRemoteControlAssistantView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 2c29de93-4e87-4c9e-a96a-93614cb49d4e) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "dd8a22a959267563eebc9fcf565156d2fdfbde59f9b5e1a45ca7d33381a7a0a1",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/controlbar/remotecontrolassistant/ControlBarRemoteControlAssistantView.kt",
-    "previous_commit": "44882cf528418c3ac4a90da77e5eedb898421861",
-    "ported_at": "2026-12-25T20:18:13+00:00"
+    "notes": [
+      "The Swift diff only narrows @State didDetachCamera to private; the Kotlin port already keeps it as a local val inside DisposableEffect, so no Kotlin line changes.",
+      "File returned unchanged."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 147260,
+    "tokens_out": 24346,
+    "seconds": 47.5,
+    "ported_at": "2026-12-26T19:28:21+00:00"
   },
   "Moblin/View/Settings/Streams/Stream/StreamSettingsView.swift": {
     "status": "error",
@@ -13486,13 +13717,23 @@
     "moblin_commit": "c861d40e79a6198cbded1604ce80c3de3707b035"
   },
   "Moblin/View/Settings/Streams/Stream/Wizard/NetworkSetup/StreamWizardNetworkSetupObsSettingsView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 691b27c9-b18f-4cd9-bd79-69c046322029) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "3487c55ad54fd4de340464c95c23538567d90303f43949846718c5df853f5f1d",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/streams/stream/wizard/networksetup/StreamWizardNetworkSetupObsSettingsView.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:18:04+00:00"
+    "notes": [
+      "The Swift diff only changes @State var portError to @State private var; Kotlin local state variables have no visibility modifier, so the Kotlin file is unchanged.",
+      "All existing Android-specific hooks and formatting in the Kotlin file are preserved byte-identical."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 44089,
+    "tokens_out": 1677,
+    "seconds": 4.2,
+    "ported_at": "2026-12-26T19:26:35+00:00"
   },
   "Moblin/View/Utils/ShortcutView.swift": {
     "status": "error",
@@ -13592,13 +13833,23 @@
     "ported_at": "2026-12-25T20:18:06+00:00"
   },
   "Moblin/View/ControlBar/QuickButton/QuickButtonGoProView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 3b24179f-a5a5-434e-be1e-ab562c369760) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "1c40f7728c17ff8db38a0e1f92c636a3cba837cdd232bde86f60cd3cde3906b8",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/controlbar/quickbutton/QuickButtonGoProView.kt",
-    "previous_commit": "c861d40e79a6198cbded1604ce80c3de3707b035",
-    "ported_at": "2026-12-25T20:18:12+00:00"
+    "notes": [
+      "The Swift change only removes `.scrollIndicators(.never)` from the horizontal ScrollView; the Kotlin port uses HorizontalPager, which shows no scroll indicators, so no Kotlin line corresponds to that modifier and the file is unchanged.",
+      "All other lines, imports and declaration order are kept byte-identical to the current Kotlin file."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 46727,
+    "tokens_out": 3660,
+    "seconds": 8.0,
+    "ported_at": "2026-12-26T19:27:49+00:00"
   },
   "Moblin/View/Settings/Scenes/Widgets/Widget/Wizard/WidgetWizardSlideshowSettingsView.swift": {
     "status": "error",
@@ -14257,13 +14508,23 @@
     "ported_at": "2026-12-25T20:16:23+00:00"
   },
   "Moblin/View/Settings/Audio/MicsGainSettingsView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 805f5c67-5726-409d-a87a-c179e096aac3) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "4e473b0bf294712a467071ac79128bf6bbcb9b12a71a909d144e743128e0c666",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/settings/audio/MicsGainSettingsView.kt",
-    "previous_commit": "e4e8ebc096598f8a2427d445f5a63e691dd19e6a",
-    "ported_at": "2026-12-25T20:16:57+00:00"
+    "notes": [
+      "Swift diff is empty, so the Kotlin file is returned unchanged from the current version.",
+      "MicGainView keeps the Android slider handling: gainDb is rounded to whole dB steps and clamped to -24..24 before calling model.updateAudioGain()."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 41481,
+    "tokens_out": 748,
+    "seconds": 2.6,
+    "ported_at": "2026-12-26T19:15:14+00:00"
   },
   "MoblinTests/Moblin/Various/Network/WebSocketClientSuite.swift": {
     "status": "ok",
@@ -14502,13 +14763,23 @@
     "ported_at": "2026-11-10T02:27:05+00:00"
   },
   "Moblin/View/Utils/TradingCardView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: 987b4ba4-251f-47a4-89c3-2c5639f17b25) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "9b9bba1e8612d66adc59876211f540e221ef43228ba817ef6d11c6b3f5e6e870",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/utils/TradingCardView.kt",
-    "previous_commit": "0292c5e7efcc2e9519f7f0927ab7b89596094758",
-    "ported_at": "2026-12-25T20:16:38+00:00"
+    "notes": [
+      "The Swift diff only makes the reduceMotion environment property private; the Kotlin translation already reads it as a local val inside the composable, so no code change is needed.",
+      "The Kotlin file is returned byte-identical."
+    ],
+    "unsupported": [],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 39456,
+    "tokens_out": 1298,
+    "seconds": 3.6,
+    "ported_at": "2026-12-26T19:10:27+00:00"
   },
   "MoblinTests/Moblin/Various/MoblinSettingsUrlSuite.swift": {
     "status": "ok",
@@ -14617,13 +14888,26 @@
     "ported_at": "2026-11-13T00:43:56+00:00"
   },
   "Moblin/View/ControlBar/QuickButtonsFilterView.swift": {
-    "status": "error",
-    "error": "402 Insufficient Balance (request_id: f04b9b4f-404b-4549-ae2d-db7bb8d91d6e) (path: /anthropic/v1/messages, type: billing_error)",
+    "status": "ok",
     "sha256": "23073645865124fc1f713361f425d3d0e9da918686ccf19f65ec1c2eb74bf0d7",
+    "moblin_commit": "d4de9abcd740ae455d5124f87ca017b7013d6fb1",
+    "mode": "incremental",
     "tier": "ui",
     "kotlin_path": "app/src/main/java/com/moblin/android/view/controlbar/QuickButtonsFilterView.kt",
-    "previous_commit": "ba625a7df18250057619eb31b88b7c0cdc5f9d13",
-    "ported_at": "2026-12-25T20:17:48+00:00"
+    "notes": [
+      "The only Swift change is the overscroll threshold constant inside FilterOnOverscrollModifier (50 vs isMac() ? 50 : 70).",
+      "In the current Kotlin file FilterOnOverscrollModifier has an empty body and filterQuickButtonsOnOverscroll just renders its content, so the changed Swift line has no Kotlin counterpart and nothing needed to be edited.",
+      "All other Kotlin lines, imports and Android hooks are returned byte-identical."
+    ],
+    "unsupported": [
+      "onScrollPhaseChange / onScrollGeometryChange (iOS 18 ScrollGeometry observation) have no Android counterpart; FilterOnOverscrollModifier body stays a no-op"
+    ],
+    "model": "deepseek-flash",
+    "backend": "api",
+    "tokens_in": 46056,
+    "tokens_out": 2546,
+    "seconds": 7.1,
+    "ported_at": "2026-12-26T19:24:13+00:00"
   },
   "Moblin/Various/Model/ModelSoundBoard.swift": {
     "status": "ok",
