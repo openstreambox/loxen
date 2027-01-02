@@ -453,12 +453,11 @@ def base_settings(config: Config, remote_control_port: int):
             },
             "web": {"enabled": True, "port": WEB_REMOTE_CONTROL_PORT},
             "password": REMOTE_CONTROL_PASSWORD,
-            "hasMigratedAssistant": True,
         },
         "location": {"enabled": True},
         "verboseStatuses": True,
         "bigAudioLevelMeter": True,
-        "debug": {"logLevel": "Debug"},
+        "debug": {"debugLogging": True},
         "show": {"stream": True, "cpu": True, "microphone": True, "cameras": True},
         "chat": {"timestampColorEnabled": True, "animatedEmotes": True},
     }
